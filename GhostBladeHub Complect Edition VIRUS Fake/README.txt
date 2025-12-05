@@ -1,47 +1,4 @@
 
-ChatGPTGhostBlade Is nnot virus its mini GPT in your pc From GhostBlaade Corporation 1999 
-Its archive From  GhostBlaade Corporation  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 |by ghostblade2000|  |ENGLISH | RUSSIA | ITALIA | GERMAN | JAPAN| GhostBlade corparation[1998-2025]  |https://github.com/ghostblade2000|
 |———————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————|
 
@@ -145,4 +102,5 @@ Sie verwenden unsere Technologien ausschließlich auf eigenes Risiko
 und akzeptieren diesen Haftungsausschluss vorbehaltlos.
 _____________________________________________________________________________________________________________________________________|
 mb............... (мб - vllt./vielleicht) |                                                           [Nicht auf alten PCs ausführen]
+
 |————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————|
